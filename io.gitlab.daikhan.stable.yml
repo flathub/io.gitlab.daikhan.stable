@@ -11,7 +11,6 @@ finish-args:
   - --socket=wayland
   - --socket=fallback-x11
   - --socket=pulseaudio
-  - --own-name=org.mpris.MediaPlayer2.daikhan
 
 modules:
   - name: clapper
@@ -32,5 +31,5 @@ modules:
       - -Dprofile=stable
     sources:
       - type: archive
-        url: https://gitlab.com/daikhan/daikhan/-/archive/0.1-alpha7/daikhan-0.1-alpha7.tar.bz2
-        sha256: 4ce436e49f46d8d21d8684603291070be99628e5e8621da7427269e07321653b
+        url: https://gitlab.com/daikhan/daikhan/-/archive/0.1-alpha8/daikhan-0.1-alpha8.tar.bz2
+        sha256: dc19978ccf1378d4a7bd581772e0f87dec906b472908fb1f120e1df3b966c669
